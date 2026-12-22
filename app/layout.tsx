@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
@@ -18,10 +19,10 @@ export const metadata: Metadata = {
   title: {
     template: '%s - Tanue Eugen-Bleck Mbunwo',
     default:
-      'Eugen - Software Engineer and materials enthusiast.',
+      'Tanue Eugen-Bleck Mbunwo - Software Engineer & Materials Informatics',
   },
   description:
-    'I&apos;m Eugen-Bleck, a software engineer and materials enthusiast based in Mountain View, CA.',
+    "I'm Eugen-Bleck, a software engineer building trustworthy AI, cryptographic provenance, and scientific tools in San Francisco, CA.",
 }
 
 export default function RootLayout({
@@ -46,6 +47,7 @@ export default function RootLayout({
               <Footer />
             </div>
           </div>
+          <Analytics />
       </body>
     </html>
   );

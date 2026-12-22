@@ -8,9 +8,11 @@ import {
   GitHubIcon,
   InstagramIcon,
   LinkedInIcon,
+  OrcidIcon,
   XIcon,
 } from '@/components/social-icons'
 import logoAionics from '@/public/logos/aionics.png'
+import logoBackOps from '@/public/logos/backops.svg'
 import logoMakonjo from '@/public/logos/makonjo.png'
 import image1 from '@/public/photos/image-1.jpg'
 import image2 from '@/public/photos/image-2.jpg'
@@ -88,7 +90,7 @@ function Role({ role }: { role: Role }) {
   return (
     <li className="flex gap-4">
       <div className="relative mt-1 flex h-10 w-10 flex-none items-center justify-center rounded-full shadow-md shadow-zinc-800/5 border border-zinc-700/50 bg-zinc-800 ring-0">
-        <Image src={role.logo} alt="" className="h-7 w-7" unoptimized />
+        <Image src={role.logo} alt="" className="h-7 w-7 object-contain" unoptimized />
       </div>
       <dl className="flex flex-auto flex-wrap gap-x-2">
         <dt className="sr-only">Company</dt>
@@ -116,14 +118,21 @@ function Role({ role }: { role: Role }) {
 function Resume() {
   const resume: Array<Role> = [
     {
-      company: 'Aionics Inc',
-      title: 'Software Engineer',
-      logo: logoAionics,
-      start: '2020',
+      company: 'BackOps AI',
+      title: 'Full Stack Software Engineer',
+      logo: logoBackOps,
+      start: '2026',
       end: {
         label: 'Present',
         dateTime: new Date().getFullYear().toString(),
       },
+    },
+    {
+      company: 'Aionics Inc',
+      title: 'Full Stack Software Engineer',
+      logo: logoAionics,
+      start: '2020',
+      end: '2026',
     },
     {
       company: 'Makonjo',
@@ -192,11 +201,11 @@ export default async function Home() {
     <>
       <Container className="mt-9">
         <div className="max-w-2xl">
-          <h1 className="text-4xl font-bold tracking-tigh sm:text-5xl text-zinc-100">
-            Software engineer, and materials enthusiast.
+          <h1 className="text-4xl font-bold tracking-tight sm:text-5xl text-zinc-100">
+            Software engineer building trustworthy tools for materials discovery.
           </h1>
           <p className="mt-6 text-base text-zinc-400">
-            I&apos;m Eugen, a software engineer and materials enthusiast based in Mountain View, CA. I work at the intersection of science and software, creating tools that help researchers accelerate materials discovery through AI and modern web technologies.
+            I&apos;m Eugen, a software engineer based in San Francisco, CA. I build AI systems, cryptographic provenance pipelines, and verification tools at the intersection of materials informatics and software security.
           </p>
           <div className="mt-6 flex gap-6">
             <SocialLink
@@ -209,14 +218,17 @@ export default async function Home() {
               aria-label="Follow on GitHub"
               icon={GitHubIcon}
             />
-            
+            <SocialLink
+              href="https://orcid.org/0009-0009-2310-8376"
+              aria-label="ORCID profile"
+              icon={OrcidIcon}
+            />
             <SocialLink href="https://x.com/eugen_bleck" aria-label="Follow on X" icon={XIcon} />
             <SocialLink
               href="https://www.instagram.com/eugen.bleck/"
               aria-label="Follow on Instagram"
               icon={InstagramIcon}
             />
-            
           </div>
         </div>
       </Container>
