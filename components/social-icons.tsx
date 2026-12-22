@@ -34,3 +34,11 @@ export function LinkedInIcon(props: React.ComponentPropsWithoutRef<'svg'>) {
     </svg>
   )
 }
+
+export function OrcidIcon(props: React.ComponentPropsWithoutRef<'svg'>) {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" {...props}>
+      <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2Zm-3.688 5.268a.937.937 0 1 1 0 1.874.937.937 0 0 1 0-1.874Zm-.769 2.948h1.538v7.434H7.543v-7.434Zm3.268 0h2.89c2.752 0 3.962 1.966 3.962 3.717 0 1.904-1.487 3.717-3.946 3.717h-2.906v-7.434Zm1.538 1.384v4.666h1.273c1.812 0 2.475-1.377 2.475-2.333 0-1.503-.96-2.333-2.517-2.333h-1.231Z" />
+    </svg>
+  )
+}

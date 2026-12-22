@@ -2,39 +2,47 @@ import { type Metadata } from 'next'
 import Image from 'next/image'
 
 import { SimpleLayout } from '@/components/simple-layout'
-import logoRdkit from '@/public/logos/rdkit.png'
 import logoAgenDevKit from '@/public/logos/agent-development-kit.png'
-import logoAionics from '@/public/logos/aionics.png'
-import logoMatSage from '@/public/logos/matsage.png'
+import logoMatGraphVerify from '@/public/logos/matgraphverify.svg'
+import logoMatSeal from '@/public/logos/matseal.svg'
+import logoPymatgen from '@/public/logos/pymatgen.png'
+import logoRdkit from '@/public/logos/rdkit.png'
 import { Card } from '@/components/card'
 
 const projects = [
   {
-    name: 'MatSage AI',
+    name: 'MatSeal',
     description:
-      'An open-source, ai toolkit for materials science, enabling researchers to pull properties from research papers using GNNs.',
-    link: { href: 'https://matsage.ai/', label: 'https://matsage.ai/' },
-    logo: logoMatSage,
+      'Post-quantum (NIST FIPS 204 ML-DSA) cryptographic provenance, SE(3)-invariant crystal Merkle proofs, and zero-pickle safetensors model sealing on PyPI.',
+    link: { href: 'https://github.com/bl3ck/matseal', label: 'github.com/bl3ck/matseal' },
+    logo: logoMatSeal,
   },
   {
-    name: 'Molecular Property Predictor',
+    name: 'MatGraphVerify',
     description:
-      'Single-substance molecular property prediction models trained using state-of-the-art graph neural networks (GNNs).',
-    link: { href: 'https://amppm.aionics.io/', label: 'amppm.aionics.io' },
-    logo: logoAionics,
+      'Neuro-symbolic and split-conformal crystal GNN verifier plus the MatPhysBench v1 benchmark for catching errors in automated literature extraction.',
+    link: { href: 'https://github.com/bl3ck/matgraphverify', label: 'github.com/bl3ck/matgraphverify' },
+    logo: logoMatGraphVerify,
+  },
+  {
+    name: 'Pymatgen Core',
+    description:
+      'Foundational Python Materials Genomics library providing core crystal structure, symmetry, and electronic structure tooling.',
+    link: { href: 'https://github.com/materialsproject/pymatgen-core', label: 'github.com/materialsproject/pymatgen-core' },
+    logo: logoPymatgen,
   },
   {
     name: 'RDKit',
     description:
       'A powerful cheminformatics and molecule rendering toolbelt for JavaScript, powered by RDKit.',
-    link: { href: 'https://github.com/rdkit/rdkit-js', label: 'https://github.com/rdkit/rdkit-js' },
+    link: { href: 'https://github.com/rdkit/rdkit-js', label: 'github.com/rdkit/rdkit-js' },
     logo: logoRdkit,
   },
   {
     name: 'Agent Development Kit',
     description:
       'An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.',
-    link: { href: 'https://github.com/google/adk-python', label: 'https://github.com/google/adk-python' },
+    link: { href: 'https://github.com/google/adk-python', label: 'github.com/google/adk-python' },
     logo: logoAgenDevKit,
   }
 ]
@@ -58,8 +66,8 @@ export const metadata: Metadata = {
 export default function Projects() {
   return (
     <SimpleLayout
-      title="Bridging software & science."
-      intro="Projects I’m proud to have worked on—helping push forward research in material informatics."
+      title="Bridging software security & materials discovery."
+      intro="Open-source tools, benchmarks, and scientific libraries I have built and contributed to across materials informatics and AI."
     >
       <ul
         role="list"
